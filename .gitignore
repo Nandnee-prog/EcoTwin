@@ -1,0 +1,53 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Machine Learning outputs
+models/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+
+# Generated data and logs
+outputs/
+logs/
+*.log
+
+# SUMO generated files
+*.rou.alt.xml
+*.netstate.xml
+*.tripinfo.xml
+*.emission.xml
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
