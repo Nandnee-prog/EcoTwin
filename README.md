@@ -24,3 +24,7 @@ Data Science and Machine Learning
 ## Project Duration
 
 14 December 2026 – 14 January 2027
+
+## Technology Selection
+
+The proposed technology stack combines SUMO for traffic simulation, Gymnasium and Ray RLlib for reinforcement learning, FastAPI for backend communication, and React for interactive visualization. These technologies will be integrated to support adaptive traffic signal control and simulated emission analysis.
