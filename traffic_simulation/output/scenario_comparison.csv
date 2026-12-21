@@ -1,0 +1,4 @@
+scenario,average_speed_kmh,maximum_vehicles,maximum_halting_vehicles,average_halting_vehicles,average_waiting_time,high_congestion_percentage,moderate_congestion_percentage,low_congestion_percentage,simulation_steps
+LOW,43.45,23,1,0.01,0.0,0.0,2.12,97.64,424
+MEDIUM,38.87,57,11,2.73,1.08,0.0,36.38,63.39,437
+HIGH,17.77,200,137,44.65,14.0,63.92,11.98,23.95,668
