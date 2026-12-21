@@ -1,0 +1,3 @@
+scenario,average_speed_kmh,average_waiting_time_seconds,average_halted_vehicles,maximum_halted_vehicles,completed_vehicles
+Baseline,18.900305857723385,7.526795517785967,37.77653631284916,107,300
+Adaptive,19.30976734194301,8.033654363086187,36.20473537604457,96,300
