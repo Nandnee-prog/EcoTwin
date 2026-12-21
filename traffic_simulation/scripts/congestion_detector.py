@@ -40,9 +40,15 @@ def main():
         "NO TRAFFIC": 0
     }
 
+    total_steps = 0
+
     with open(INPUT_FILE, "r", newline="") as input_file:
 
         reader = csv.DictReader(input_file)
+
+        if not reader.fieldnames:
+            print("Traffic data file is empty!")
+            return
 
         fieldnames = reader.fieldnames + ["congestion_level"]
 
@@ -72,6 +78,7 @@ def main():
                 writer.writerow(row)
 
                 congestion_summary[level] += 1
+                total_steps += 1
 
                 print(
                     f"Time: {row['simulation_time']}s | "
@@ -81,8 +88,26 @@ def main():
 
     print("\n========== CONGESTION SUMMARY ==========")
 
+    if total_steps == 0:
+        print("No simulation records found.")
+        return
+
     for level, count in congestion_summary.items():
-        print(f"{level}: {count} simulation steps")
+
+        percentage = (count / total_steps) * 100
+
+        print(
+            f"{level}: {count} steps "
+            f"({percentage:.2f}%)"
+        )
+
+    most_common = max(
+        congestion_summary,
+        key=congestion_summary.get
+    )
+
+    print("\nTotal simulation steps:", total_steps)
+    print("Most frequent congestion level:", most_common)
 
     print("\nAnalysis saved to:", OUTPUT_FILE)
 
