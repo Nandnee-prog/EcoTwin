@@ -197,7 +197,7 @@ body {
 }
 
 .map-placeholder {
-  height: 330px;
+  height: 400px;
   border-radius: 9px;
   border: 1px solid #2b3b51;
   background-color: #101c2c;
@@ -308,4 +308,71 @@ body {
   min-height: 330px;
   border-radius: 9px;
   background: #101c2c;
+}
+.map-legend {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  background: #172338;
+  padding: 14px 18px;
+  border: 1px solid #34445c;
+  border-radius: 10px;
+  color: #e5eaf3;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.map-legend strong {
+  margin-bottom: 4px;
+  color: #42d9b9;
+}
+
+.map-legend div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-dot.low {
+  background: #22c55e;
+}
+
+.legend-dot.medium {
+  background: #facc15;
+}
+
+.legend-dot.high {
+  background: #ef4444;
+}
+
+.simulation-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.simulation-buttons button {
+  padding: 10px 22px;
+  border: 1px solid #34445c;
+  border-radius: 8px;
+  background: #18283b;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.simulation-buttons button:hover {
+  background: #42d9b9;
+  color: #071522;
 }
